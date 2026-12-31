@@ -1,0 +1,16 @@
+{
+  "name": "cd-from-flight",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Recover drag coefficient from rocket altimeter flight logs.",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "bin": { "cd-from-flight": "src/cdFromFlight.mjs" },
+  "scripts": {
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "vitest": "^5.1.2"
+  },
+  "engines": { "node": ">=20" }
+}
